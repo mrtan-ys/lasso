@@ -1,0 +1,39 @@
+.venv/
+__pycache__/
+.DS_Store
+Thumbs.db
+.mypy_cache/
+.ruff_cache/
+*.log
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+*.egg-info/
+
+# Generated experiment outputs
+results/**/seed*/
+results/**/*.png
+results/**/*.npz
+results/**/*.tex
+results/**/*.pdf
+
+# Superseded single-run outputs
+results/synthetic/
+results/real/
+results/lowdim/
+results/corr0/
+results/corr08/
+
+# Keep aggregated summaries
+!results/multiseed/*/benchmark_summary.csv
+!results/multiseed/highdim/path_summary.csv
+!results/multiseed/highdim/path_metrics_by_seed.csv
+!results/multiseed/real/seed_summary.csv
+!results/multiseed/real/error_curve_summary.csv
+!results/multiseed/sensitivity/sensitivity.csv
+!results/multiseed/sensitivity/admm_adaptive_summary.csv
+!results/multiseed/correlation_sweep.csv
+!results/multiseed/paired_iteration_tests.csv
+!results/multiseed/convergence_rate_summary.csv
+!results/multiseed/estimators/estimator_comparison_summary.csv

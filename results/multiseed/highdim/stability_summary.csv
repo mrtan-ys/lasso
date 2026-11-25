@@ -1,0 +1,2 @@
+lambda,lambda_ratio,n_subsamples,subsample_fraction,mean_jaccard,std_jaccard,n_stable,stable_precision,stable_recall,stable_f1
+10.311416186520923,0.01373823795883263,20,0.8,0.8200067541154498,0.06757184038250767,18,1.0,0.9,0.9473684210526316

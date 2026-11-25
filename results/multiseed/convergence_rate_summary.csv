@@ -1,0 +1,5 @@
+problem,method,gap_0.01,gap_0.0001,gap_1e-06,gap_1e-08
+lowdim,ista,16,23,29,36
+lowdim,fista,15,22,33,44
+corr08,ista,3975,5910,7869,9835
+corr08,fista,481,1302,3398,5494

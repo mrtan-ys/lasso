@@ -43,6 +43,9 @@ clean:
 		! -name 'correlation_sweep.csv' \
 		! -name 'paired_iteration_tests.csv' \
 		! -name 'convergence_rate_summary.csv' \
-		! -name 'estimator_comparison_summary.csv' -delete
+		! -name 'estimator_comparison_summary.csv' \
+		! -name 'estimator_comparison_by_seed.csv' \
+		! -name 'correlation_conditioning.csv' \
+		! -name 'stability_summary.csv' -delete
 	find results/multiseed -type d -empty -delete
 	rm -rf results/figures

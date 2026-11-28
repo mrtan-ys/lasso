@@ -275,7 +275,8 @@ and keep new experiment outputs reproducible with fixed seeds.
 Licensed under the Apache License, Version 2.0. See [`LICENSE`](LICENSE) for the
 full text.
 
-Copyright 2026 The Lasso Course Project Authors.
+Copyright 2026 The Hong Kong Polytechnic University.
+Authored by Yuesheng Tan (mrtan-ys).
 
 ## Acknowledgements
 
